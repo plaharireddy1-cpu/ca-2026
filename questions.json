@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "category": "National",
+    "question": "Which body conducts Lok Sabha and State Assembly elections in India?",
+    "options": ["NITI Aayog", "Election Commission of India", "UPSC", "Finance Commission"],
+    "correctIndex": 1,
+    "explanation": "Article 324 vests election superintendence in the Election Commission of India."
+  },
+  {
+    "id": "2",
+    "category": "Economy",
+    "question": "Who is the ex-officio Chairperson of RBI’s Monetary Policy Committee?",
+    "options": ["Finance Minister", "RBI Governor", "Chief Economic Advisor", "SEBI Chief"],
+    "correctIndex": 1,
+    "explanation": "The RBI Governor chairs the six-member Monetary Policy Committee."
+  },
+  {
+    "id": "3",
+    "category": "Sports",
+    "question": "Which three nations co-hosted the 2026 FIFA World Cup?",
+    "options": ["USA, Canada, Mexico", "Spain, Portugal, Morocco", "France, Germany, Italy", "Japan, South Korea, China"],
+    "correctIndex": 0,
+    "explanation": "The 2026 FIFA World Cup was hosted across the USA, Canada, and Mexico."
+  }
+]
